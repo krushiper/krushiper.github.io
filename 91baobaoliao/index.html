@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91暴爆料_热点爆料网_车圈舆论观察</title>
+<meta name="description" content="91暴爆料是专注热点资讯与爆料线索的中文官网，提供车圈舆论观察、事件时间线与栏目更新，帮助你快速看懂每条爆料背后的细节。">
+<meta name="keywords" content="91暴爆料,热点爆料网,车圈舆论观察,爆料线索,事件时间线">
+<meta name="theme-color" content="#0f2742">
+<meta property="og:title" content="91暴爆料_热点爆料网_车圈舆论观察">
+<meta property="og:description" content="91暴爆料官网，专注热点资讯与爆料线索整理，提供车圈舆论观察、事件时间线与栏目更新。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f2742;
+  --brand-2:#1f5f8b;
+  --accent:#e0533d;
+  --accent-2:#f0a13a;
+  --ink:#1c2633;
+  --ink-2:#4a5a6e;
+  --line:#dbe3ec;
+  --bg:#f3f6fa;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --shadow:0 10px 30px rgba(15,39,66,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));z-index:99;transition:width .1s linear}
+
+/* 头部 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;color:var(--brand);font-size:1.25rem}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;box-shadow:0 6px 14px rgba(31,95,139,.28)}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.55rem .85rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:#eaf1f8;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.btn{border:none;cursor:pointer;border-radius:10px;padding:.55rem 1rem;font-weight:600;transition:transform .15s,box-shadow .15s,background .2s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(224,83,61,.28)}
+.btn-primary:hover{background:#c9412d}
+.btn-ghost{background:#eaf1f8;color:var(--brand)}
+.btn-ghost:hover{background:#dce8f4}
+.nav-toggle{display:none;background:#eaf1f8;border:none;border-radius:10px;width:42px;height:42px;cursor:pointer;color:var(--brand);font-size:1.2rem}
+
+/* 移动端导航抽屉 */
+.drawer{position:fixed;inset:0 0 0 auto;width:min(300px,82vw);background:#fff;box-shadow:-10px 0 40px rgba(15,39,66,.18);transform:translateX(105%);transition:transform .28s ease;z-index:70;padding:1.2rem;display:flex;flex-direction:column;gap:.35rem}
+.drawer.open{transform:translateX(0)}
+.drawer .close{align-self:flex-end;background:#f0f4f9;border:none;border-radius:8px;width:38px;height:38px;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+.drawer a{padding:.8rem .9rem;border-radius:10px;color:var(--ink);font-weight:600;border:1px solid transparent}
+.drawer a:hover{background:#f2f6fb;border-color:var(--line)}
+.overlay{position:fixed;inset:0;background:rgba(10,20,35,.45);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.overlay.show{opacity:1;pointer-events:auto}
+
+/* Hero */
+.hero{position:relative;color:#fff;padding:5rem 0 4.2rem;overflow:hidden;background:linear-gradient(120deg,#0b1d33 0%,#14375b 55%,#1f5f8b 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(900px 380px at 82% 18%,rgba(224,83,61,.35),transparent 60%),radial-gradient(700px 320px at 8% 90%,rgba(240,161,58,.22),transparent 60%)}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:.35rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.24;margin:1rem 0 .9rem;font-weight:800}
+.hero h1 span{color:var(--accent-2)}
+.hero p{color:#cfe0ef;font-size:1.02rem;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-cta .btn{padding:.8rem 1.4rem;border-radius:12px}
+.hero-cta .btn-primary{background:var(--accent);box-shadow:0 10px 24px rgba(224,83,61,.35)}
+.hero-cta .btn-outline{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.hero-cta .btn-outline:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#a9c3d8}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;padding:.7rem .3rem .2rem;font-size:.85rem;color:#bdd4e6}
+
+/* 通用 section */
+section{padding:4.2rem 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:.2rem 0 .6rem;color:var(--brand);font-weight:800}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.2px;text-transform:uppercase}
+
+/* 搜索筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.8rem}
+.search-form{display:flex;gap:.5rem;flex:1;min-width:240px}
+.search-form input{flex:1;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;background:#f9fbfe;color:var(--ink)}
+.search-form input:focus{border-color:var(--brand-2);background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{background:#eef3f9;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.tag:hover{background:#e2ecf6;color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-2);min-height:1.4em}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,39,66,.14)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{position:absolute;top:.8rem;left:.8rem;background:rgba(224,83,61,.94);color:#fff;font-size:.76rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;letter-spacing:.5px}
+.card-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand);line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7a8ba0}
+.card-actions{display:flex;gap:.4rem}
+.icon-btn{background:#f1f5fa;border:1px solid var(--line);border-radius:9px;padding:.3rem .6rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.25rem}
+.icon-btn:hover{background:#e4eef8;color:var(--brand)}
+.icon-btn.liked{background:#ffeee9;border-color:#f6c3b7;color:var(--accent)}
+.icon-btn.saved{background:#fff5e5;border-color:#f3d8a9;color:#a9741a}
+
+/* 关于 */
+.about-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.about-wrap img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.about ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about li{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem}
+.about li strong{color:var(--brand)}
+.about li .dot{width:22px;height:22px;flex:0 0 auto;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-size:.72rem;margin-top:.2rem}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.tl-item{position:relative;margin-bottom:1.5rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.tl-item::before{content:"";position:absolute;left:-1.58rem;top:1.3rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700}
+.tl-item h3{margin:.25rem 0 .4rem;font-size:1.02rem;color:var(--brand)}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 数据条 */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,#0b1d33,#1f5f8b);color:#fff;border-radius:24px;padding:2.8rem 2rem;text-align:center;box-shadow:0 20px 46px rgba(15,39,66,.28);position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 240px at 85% 10%,rgba(224,83,61,.34),transparent 60%)}
+.cta h2{position:relative;z-index:2;margin:.2rem 0 .7rem;font-size:clamp(1.5rem,2.8vw,2rem)}
+.cta p{position:relative;z-index:2;color:#cfe0ef;max-width:60ch;margin:0 auto 1.6rem}
+.cta .hero-cta{justify-content:center;position:relative;z-index:2}
+
+/* 页脚 */
+.site-footer{background:#0b1d33;color:#b8cde0;padding:3rem 0 1.4rem;margin-top:3.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer a{color:#b8cde0;font-size:.9rem;display:block;padding:.22rem 0}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7f97ad}
+
+/* 弹窗 / Toast */
+.modal{position:fixed;inset:0;display:grid;place-items:center;background:rgba(9,18,30,.55);z-index:90;opacity:0;pointer-events:none;transition:.25s;padding:1rem}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(12px);transition:.25s}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin:0 0 .5rem;color:var(--brand)}
+.modal-box p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.modal-box label{display:block;font-size:.86rem;color:var(--ink-2);margin:.6rem 0 .3rem}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;background:#f9fbfe}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);background:#10233a;color:#fff;padding:.75rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:100}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+#topBtn{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(15,39,66,.3);opacity:0;pointer-events:none;transition:.25s;z-index:55}
+#topBtn.show{opacity:1;pointer-events:auto}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .about-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav,.header-actions .btn-ghost{display:none}
+  .nav-toggle{display:block}
+  section{padding:3rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:3.2rem 0 2.8rem}
+  .hero-stats{gap:1.1rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .logo{font-size:1.05rem}
+  .hero-cta .btn{width:100%;text-align:center}
+  .stats-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">91</span>91暴爆料</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#hot" class="active">热门爆料</a>
+      <a href="#about">栏目介绍</a>
+      <a href="#timeline">事件脉络</a>
+      <a href="#faq">常见问题</a>
+      <a href="#submit">预约入口</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" data-open="contribute">我要爆料</button>
+      <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="移动端导航">
+  <button class="close" id="drawerClose" aria-label="关闭导航">✕</button>
+  <a href="#hot">热门爆料</a>
+  <a href="#about">栏目介绍</a>
+  <a href="#timeline">事件脉络</a>
+  <a href="#faq">常见问题</a>
+  <a href="#submit">预约入口</a>
+  <button class="btn btn-primary" data-open="contribute" style="margin-top:.8rem">我要爆料</button>
+</aside>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">● 今日线索更新 12 条</span>
+        <h1>91暴爆料：把<span>热点线索</span>梳理成清晰的事件脉络</h1>
+        <p>91暴爆料官网聚焦热点资讯与舆论观察，围绕车圈动态、消费维权与公开话题，提供来源标注、时间线整理与栏目更新，让每条爆料都有据可查、有迹可循。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">查看热门爆料</a>
+          <button class="btn btn-outline" data-open="contribute">提交一条线索</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>4,860+</b><span>累计线索条目</span></div>
+          <div><b>26</b><span>专题栏目</span></div>
+          <div><b>92%</b><span>线索源码标注</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70" alt="91暴爆料编辑部在大屏前整理热点线索与事件时间线" loading="eager">
+        <figcaption class="cap"><span>91暴爆料编辑部 · 线索核对台</span><span>2026-12-03</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Hot Leads</span>
+        <h2>热门爆料与舆论观察</h2>
+        <p>以下内容围绕车圈舆论、消费争议与话题脉络展开，支持关键词搜索与标签筛选。点击卡片上的点赞、收藏按钮，可以看到即时状态变化。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-form" id="searchForm" role="search">
+          <input id="searchInput" type="search" placeholder="搜索爆料关键词，如：续航、维权、发布" aria-label="搜索爆料关键词">
+          <button class="btn btn-primary" type="submit">搜索</button>
+        </form>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="车圈">车圈</button>
+          <button class="tag" data-tag="消费">消费</button>
+          <button class="tag" data-tag="舆论">舆论</button>
+          <button class="tag" data-tag="科技">科技</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 条爆料，按热度排序。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tag="车圈" data-title="新能源车型冬季续航实测争议 91暴爆料跟进">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=70" alt="新能源车辆在低温环境下进行续航实测，对应91暴爆料冬季续航争议线索">
+            <span class="badge">车圈</span>
+          </div>
+          <div class="card-body">
+            <h3>新能源冬季续航实测：车主实测与宣传值差多少</h3>
+            <p>多条线索指向低温环境下的续航落差。91暴爆料整理了实测条件、气温与路况，并对厂商口径做了时间线还原。</p>
+            <div class="card-meta">
+              <span>2026-12-02 · 热度 96</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">👍 <span>128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费" data-title="新能源补贴申领流程引发讨论 91暴爆料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="车主在办理新能源购车补贴申领材料，91暴爆料消费线索配图">
+            <span class="badge">消费</span>
+          </div>
+          <div class="card-body">
+            <h3>补贴申领流程卡点：消费者最关心的三处细节</h3>
+            <p>围绕申领材料、审核周期与到账时间，91暴爆料汇总了公开反馈，把模糊表述拆解成可核对的节点说明。</p>
+            <div class="card-meta">
+              <span>2026-12-01 · 热度 91</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">👍 <span>96</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="舆论" data-title="新款智能座舱评测争议 91暴爆料舆论观察">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=70" alt="智能座舱屏幕与语音交互界面，91暴爆料舆论观察配图">
+            <span class="badge">舆论</span>
+          </div>
+          <div class="card-body">
+            <h3>智能座舱评测口径不一：同一功能为何评价相反</h3>
+            <p>同一套语音与车机功能，在不同评测中出现相反结论。91暴爆料比对了测试脚本与版本差异，尝试还原分歧来源。</p>
+            <div class="card-meta">
+              <span>2026-11-30 · 热度 88</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">👍 <span>74</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="车圈" data-title="动力电池回收链条爆料 91暴爆料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=800&q=70" alt="动力电池拆解与回收作业现场，91暴爆料车圈线索配图">
+            <span class="badge">车圈</span>
+          </div>
+          <div class="card-body">
+            <h3>动力电池回收链条：从门店返厂到拆解的路径</h3>
+            <p>线索显示，部分退役电池的流向与公开台账并不一致。91暴爆料按环节列出可能出现的断点，并标注待核实信息。</p>
+            <div class="card-meta">
+              <span>2026-11-29 · 热度 85</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">👍 <span>63</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科技" data-title="辅助驾驶识别误报讨论 91暴爆料科技观察">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=70" alt="道路上车辆驾驶辅助识别画面，91暴爆料科技类线索配图">
+            <span class="badge">科技</span>
+          </div>
+          <div class="card-body">
+            <h3>辅助驾驶识别误报：雨雾场景下的系统边界</h3>
+            <p>雨雾天气触发误报的情况被反复提及。91暴爆料收集了时间、天气与提示文案三要素，归纳出可复现的场景特征。</p>
+            <div class="card-meta">
+              <span>2026-11-28 · 热度 79</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">👍 <span>58</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费" data-title="售后服务工时定价争议 91暴爆料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=70" alt="售后服务网点接待台与工单明细，91暴爆料消费争议配图">
+            <span class="badge">消费</span>
+          </div>
+          <div class="card-body">
+            <h3>售后工时定价：同一项目为何报价相差四成</h3>
+            <p>同城不同门店的工时费差异，是近期线索中的高频问题。91暴爆料以项目为单位，整理了报价差异与解释口径。</p>
+            <div class="card-meta">
+              <span>2026-11-27 · 热度 76</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">👍 <span>47</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="result-note" id="emptyNote" style="display:none">没有匹配的爆料，换个关键词试试，例如“续航”“补贴”“座舱”。</p>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container about">
+      <div class="about-wrap">
+        <div>
+          <span class="kicker">About</span>
+          <h2 style="color:var(--brand);font-size:clamp(1.5rem,2.6vw,2rem);margin:.2rem 0 .7rem">91暴爆料栏目定位与工作方式</h2>
+          <p style="color:var(--ink-2)">91暴爆料不是简单的信息搬运站点。我们把“爆料”理解为一条需要被核对的线索：来源是谁、时间在哪、证据形态是什么、与公开信息是否一致。正因如此，91暴爆料的每条内容都会尽量给出可复核的节点，而不是只给结论。</p>
+          <ul>
+            <li><span class="dot">1</span><div><strong>来源标注：</strong>线索按“当事人自述、公开信息、第三方观察”三类标注，读者可自行判断证据强度。</div></li>
+            <li><span class="dot">2</span><div><strong>时间线整理：</strong>同一话题按发生顺序排列，避免旧信息被当作新进展反复传播。</div></li>
+            <li><span class="dot">3</span><div><strong>交叉验证：</strong>对涉及具体数值的爆料，核对不同渠道的一致性与矛盾点。</div></li>
+            <li><span class="dot">4</span><div><strong>持续更新：</strong>已发布条目在出现新回应时补充修订说明，并保留原发布时间。</div></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="91暴爆料编辑团队核对爆料线索与公开资料的桌面场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>近期事件脉络</h2>
+        <p>把分散的爆料按时间排好，往往比结论本身更有价值。以下是91暴爆料本周重点跟进的三条脉络。</p>
+      </div>
+      <div class="stats-grid" style="margin-bottom:2rem">
+        <div class="stat"><b>12</b><span>本周新增线索</span></div>
+        <div class="stat"><b>7</b><span>已交叉核实条目</span></div>
+        <div class="stat"><b>5</b><span>涉及公开回应</span></div>
+        <div class="stat"><b>3</b><span>持续跟进话题</span></div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>冬季续航争议进入第二轮比对</h3>
+          <p>91暴爆料依据车主上传的仪表数据与第三方测试记录，整理出气温、空调设定与平均车速三列对照，发现差异主要集中在低温空调持续开启的场景。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>补贴申领环节补充说明</h3>
+          <p>针对审核周期问题，相关方在公开渠道补充了材料清单说明。91暴爆料同步更新了时间线，并标注了与先前说法的差异点。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-29">2026-11-29</time>
+          <h3>座舱评测分歧的版本因素被提出</h3>
+          <p>有读者指出测评所用系统版本不同。91暴爆料据此补充了版本号字段，并回溯了两次测试的时间间隔，为分歧提供了另一种解释。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-27">2026-11-27</time>
+          <h3>售后工时报价差异的横向整理</h3>
+          <p>以同一项目为基准，91暴爆料收集了三家网点的公开报价与工单明细，呈现了工时单价与配件价格的构成差异。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How to read</span>
+        <h2>怎样看懂一条爆料</h2>
+        <p>91暴爆料建议读者在阅读任何爆料时先问三个问题：证据是什么形态、时间点是否明确、是否存在多个独立来源。下面用几步说明常见的判断方法。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card" style="padding:1.4rem">
+          <h3>第一步：看证据形态</h3>
+          <p>截图、录音、单据、系统日志的说服力并不相同。91暴爆料在整理时会尽量说明证据的具体形态，避免用一句“有图有真相”代替判断。纸质单据、可交互的系统截图通常比转述文字更有核实价值。</p>
+        </article>
+        <article class="card" style="padding:1.4rem">
+          <h3>第二步：看时间是否闭合</h3>
+          <p>很多争议其实来自时间错位。把发布时间、发生时间与回应时间分开记录，是91暴爆料制表时的固定动作。时间一旦闭合，多数看似矛盾的说法都能得到合理解释。</p>
+        </article>
+        <article class="card" style="padding:1.4rem">
+          <h3>第三步：看来源是否独立</h3>
+          <p>十条转述可能来自同一位当事人。91暴爆料在标注来源时会去重，把同一源头的重复内容合并计数，让“关注热度”和“独立来源数量”分开呈现，避免误判事件量级。</p>
+        </article>
+        <article class="card" style="padding:1.4rem">
+          <h3>第四步：看是否有公开回应</h3>
+          <p>有回应的爆料与无回应的爆料，在信息完整度上差别很大。91暴爆料会在条目内单列“公开回应”字段，并注明回应渠道与时间，方便读者判断后续进展。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于91暴爆料的常见问题</h2>
+        <p>点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91暴爆料的线索从哪里来？<span class="plus">+</span></button>
+          <div class="faq-a"><p>主要来自读者投稿、公开渠道反馈与编辑团队的日常收集。91暴爆料会对线索做初步核对，包括时间、地点、涉及方与证据形态，确认可呈现后再整理发布，并保留可追溯的原始时间点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿后多久会收到反馈？<span class="plus">+</span></button>
+          <div class="faq-a"><p>通常在一至两个工作日内完成初筛。若线索包含明确时间与可核对的证据描述，91暴爆料会优先安排整理；信息不完整的投稿会被退回并附上补充建议，方便再次提交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的爆料没有给出结论？<span class="plus">+</span></button>
+          <div class="faq-a"><p>当证据尚不足以支撑判断时，91暴爆料会选择呈现事实节点与待核对项，而不是替读者下结论。这种方式在处理多方说法冲突的线索时尤为重要，也能避免把推测当作事实传播。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的点赞和收藏会保存吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>当前版本的状态变化保存在本地浏览器中，刷新后仍会保留你的点赞与收藏偏好，用于快速回看你关注过的爆料条目。清理浏览器数据后状态会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系91暴爆料编辑部？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可通过页面上的“我要爆料”入口提交线索或留下联系方式。请在描述中尽量写明时间、地点与涉及对象，并说明你掌握的线索形态，以便编辑部安排后续沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit">
+    <div class="container">
+      <div class="cta">
+        <span class="kicker" style="color:var(--accent-2)">Contribute</span>
+        <h2>你手上的一条线索，可能正是事件的关键节点</h2>
+        <p>91暴爆料欢迎读者提供有明确时间、地点与证据形态的信息。提交入口开放中，编辑部会在工作日进行初筛与回访。</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-open="contribute">立即提交爆料</button>
+          <button class="btn btn-outline" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>91暴爆料</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem">91暴爆料官网，专注热点爆料线索整理与舆论观察，提供事件时间线、栏目更新与投稿入口，帮助读者建立可核对的判断方法。</p>
+        <p style="font-size:.84rem;color:#7f97ad;margin:0">更新日期：2026-12-03</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <a href="#hot">热门爆料</a>
+        <a href="#about">栏目介绍</a>
+        <a href="#timeline">事件脉络</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <a href="#hot">车圈动态</a>
+        <a href="#hot">消费争议</a>
+        <a href="#hot">舆论观察</a>
+        <a href="#hot">科技话题</a>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <a href="#submit">提交爆料</a>
+        <a href="#submit">复制链接</a>
+        <a href="#faq">投稿说明</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91暴爆料 · 内容整理与舆论观察</span>
+      <span>页面内容仅供参考，线索请以原始来源为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="contributeModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+    <h3 id="cmTitle">提交爆料线索</h3>
+    <p>请简要描述事件时间、地点与涉及对象，编辑部会在一至两个工作日内完成初筛。</p>
+    <form id="contributeForm">
+      <label for="cTopic">线索主题</label>
+      <input id="cTopic" name="topic" type="text" placeholder="例如：某车型冬季续航实测差异" required>
+      <label for="cDesc">线索描述</label>
+      <textarea id="cDesc" name="desc" rows="4" placeholder="尽量写明时间、地点、证据形态" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close>取消</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91暴爆料",
+  "url":"https://www.example.com/91baobaoliao",
+  "description":"91暴爆料是专注热点资讯与爆料线索的中文官方站点，提供车圈舆论观察、事件时间线与栏目更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"91暴爆料编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/91baobaoliao?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 进度条 */
+  const progress=document.getElementById('progress');
+  const topBtn=document.getElementById('topBtn');
+  function onScroll(){
+    const h=document.documentElement;
+    const max=h.scrollHeight-h.clientHeight;
+    const p=max>0?(h.scrollTop/max)*100:0;
+    progress.style.width=p+'%';
+    if(h.scrollTop>420){topBtn.classList.add('show')}else{topBtn.classList.remove('show')}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+  /* 移动端导航 */
+  const navToggle=document.getElementById('navToggle');
+  const drawer=document.getElementById('drawer');
+  const overlay=document.getElementById('overlay');
+  const drawerClose=document.getElementById('drawerClose');
+  function openDrawer(){drawer.classList.add('open');overlay.classList.add('show');navToggle.setAttribute('aria-expanded','true')}
+  function closeDrawer(){drawer.classList.remove('open');overlay.classList.remove('show');navToggle.setAttribute('aria-expanded','false')}
+  navToggle.addEventListener('click',openDrawer);
+  drawerClose.addEventListener('click',closeDrawer);
+  overlay.addEventListener('click',closeDrawer);
+  drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeDrawer));
+
+  /* 导航高亮 */
+  const navLinks=document.querySelectorAll('.nav a');
+  const sections=['hot','about','timeline','faq','submit'].map(id=>document.getElementById(id));
+  const secObserver=new IntersectionObserver(entries=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){
+        navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id));
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(s=>s&&secObserver.observe(s));
+
+  /* Toast */
+  const toast=document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>toast.classList.remove('show'),2000);
+  }
+
+  /* 搜索与标签筛选 */
+  const cards=Array.from(document.querySelectorAll('#cardGrid .card'));
+  const searchInput=document.getElementById('searchInput');
+  const searchForm=document.getElementById('searchForm');
+  const tagBar=document.getElementById('tagBar');
+  const resultNote=document.getElementById('resultNote');
+  const emptyNote=document.getElementById('emptyNote');
+  let currentTag='all';
+
+  function applyFilter(){
+    const kw=searchInput.value.trim().toLowerCase();
+    let visible=0;
+    cards.forEach(card=>{
+      const tagOk=currentTag==='all'||card.dataset.tag===currentTag;
+      const text=(card.dataset.title+' '+card.textContent).toLowerCase();
+      const kwOk=!kw||text.includes(kw);
+      const show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    resultNote.textContent='共 '+visible+' 条爆料'+(kw?'，关键词“'+searchInput.value.trim()+'”':'')+'。';
+    emptyNote.style.display=visible?'none':'block';
+  }
+  searchForm.addEventListener('submit',e=>{e.preventDefault();applyFilter()});
+  searchInput.addEventListener('input',applyFilter);
+  tagBar.addEventListener('click',e=>{
+    const btn=e.target.closest('.tag');
+    if(!btn)return;
+    tagBar.querySelectorAll('.tag').forEach(t=>t.classList.remove('active'));
+    btn.classList.add('active');
+    currentTag=btn.dataset.tag;
+    applyFilter();
+  });
+
+  /* 点赞 & 收藏 */
+  const saved=JSON.parse(localStorage.getItem('baoliaoSaved')||'{}');
+  const liked=JSON.parse(localStorage.getItem('baoliaoLiked')||'{}');
+  cards.forEach((card,idx)=>{
+    const likeBtn=card.querySelector('.like-btn');
+    const saveBtn=card.querySelector('.save-btn');
+    const baseKey='card-'+idx;
+    if(liked[baseKey]){likeBtn.classList.add('liked');likeBtn.setAttribute('aria-pressed','true')}
+    if(saved[baseKey]){saveBtn.classList.add('saved');saveBtn.setAttribute('aria-pressed','true');saveBtn.textContent='★ 已收藏'}
+    likeBtn.addEventListener('click',()=>{
+      const span=likeBtn.querySelector('span');
+      let n=parseInt(span.textContent,10);
+      const on=!likeBtn.classList.contains('liked');
+      likeBtn.classList.toggle('liked',on);
+      likeBtn.setAttribute('aria-pressed',String(on));
+      span.textContent=on?n+1:n-1;
+      liked[baseKey]=on;
+      localStorage.setItem('baoliaoLiked',JSON.stringify(liked));
+      showToast(on?'已点赞这条爆料':'已取消点赞');
+    });
+    saveBtn.addEventListener('click',()=>{
+      const on=!saveBtn.classList.contains('saved');
+      saveBtn.classList.toggle('saved',on);
+      saveBtn.setAttribute('aria-pressed',String(on));
+      saveBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      saved[baseKey]=on;
+      localStorage.setItem('baoliaoSaved',JSON.stringify(saved));
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',()=>{
+      const open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',String(open));
+    });
+  });
+
+  /* 弹窗 */
+  const modal=document.getElementById('contributeModal');
+  function openModal(){modal.classList.add('show');modal.setAttribute('aria-hidden','false');const f=modal.querySelector('input');f&&f.focus()}
+  function closeModal(){modal.classList.remove('show');modal.setAttribute('aria-hidden','true')}
+  document.querySelectorAll('[data-open="contribute"]').forEach(b=>b.addEventListener('click',()=>{closeDrawer();openModal()}));
+  modal.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',closeModal));
+  modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+  document.getElementById('contributeForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    closeModal();
+    e.target.reset();
+    showToast('线索已提交，编辑部将尽快与您联系');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',async()=>{
+    const url=location.href;
+    try{
+      if(navigator.clipboard&&window.isSecureContext){
+        await navigator.clipboard.writeText(url);
+      }else{
+        const ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        document.execCommand('copy');document.body.removeChild(ta);
+      }
+      showToast('链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+})();
+</script>
+</body>
+</html>
